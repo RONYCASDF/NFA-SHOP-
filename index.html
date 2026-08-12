@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NFA Vault — Fortnite Accounts</title>
+  <meta name="description" content="Premium Fortnite account marketplace UI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <header class="header">
+    <a class="brand" href="#">
+      <span class="brand-mark">N</span>
+      <span>NFA<span class="accent">VAULT</span></span>
+    </a>
+
+    <nav class="nav">
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#how">How it works</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search" id="searchBtn">⌕</button>
+      <button class="cart-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> PREMIUM FORTNITE ACCOUNTS</div>
+        <h1>YOUR NEXT<br><em>FORTNITE</em> ACCOUNT.</h1>
+        <p>Browse Full Access, NFA and skin-count categories in one clean marketplace.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#shop">Browse accounts →</a>
+          <a class="btn ghost" href="#categories">Explore categories</a>
+        </div>
+        <div class="stats">
+          <div><strong>500+</strong><span>Accounts listed</span></div>
+          <div><strong>24/7</strong><span>Support</span></div>
+          <div><strong>Fast</strong><span>Delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="banner.png" alt="Fortnite themed promotional artwork">
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head">
+        <div>
+          <span class="kicker">BROWSE BY TYPE</span>
+          <h2>Find your account</h2>
+        </div>
+        <span class="section-note">Choose a category to filter the store</span>
+      </div>
+
+      <div class="category-grid">
+        <button class="category-card type-filter" data-filter="full">
+          <span class="cat-icon">🔐</span><b>FULL ACCESS</b><small>Full access accounts</small>
+        </button>
+        <button class="category-card type-filter" data-filter="nfa">
+          <span class="cat-icon">⚡</span><b>NFA ACCOUNTS</b><small>Instant NFA listings</small>
+        </button>
+        <button class="category-card type-filter" data-filter="random">
+          <span class="cat-icon">🎲</span><b>RANDOM</b><small>Random Fortnite accounts</small>
+        </button>
+        <button class="category-card skin-filter" data-skins="1-20">
+          <span class="cat-icon">1–20</span><b>1–20 SKINS</b><small>Starter collections</small>
+        </button>
+        <button class="category-card skin-filter" data-skins="20+">
+          <span class="cat-icon">20+</span><b>20+ SKINS</b><small>More to flex</small>
+        </button>
+        <button class="category-card skin-filter" data-skins="50+">
+          <span class="cat-icon">50+</span><b>50+ SKINS</b><small>Loaded accounts</small>
+        </button>
+        <button class="category-card skin-filter" data-skins="100+">
+          <span class="cat-icon">100+</span><b>100+ SKINS</b><small>Serious collections</small>
+        </button>
+        <button class="category-card skin-filter" data-skins="200+">
+          <span class="cat-icon">200+</span><b>200+ SKINS</b><small>Ultimate collections</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-head">
+        <div>
+          <span class="kicker">LATEST LISTINGS</span>
+          <h2>Featured accounts</h2>
+        </div>
+        <div class="filters">
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="low">Price: Low → High</option>
+            <option value="high">Price: High → Low</option>
+            <option value="skins">Most skins</option>
+          </select>
+          <button class="clear-btn" id="clearFilters">Clear filters</button>
+        </div>
+      </div>
+      <div class="active-filter" id="activeFilter">Showing all accounts</div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="how section" id="how">
+      <div class="section-head">
+        <div><span class="kicker">SIMPLE PROCESS</span><h2>How it works</h2></div>
+      </div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Choose</h3><p>Pick an account from the category that fits you.</p></div>
+        <div class="step"><span>02</span><h3>Checkout</h3><p>Review the listing details before placing your order.</p></div>
+        <div class="step"><span>03</span><h3>Receive</h3><p>Delivery details are shown after your order is processed.</p></div>
+      </div>
+    </section>
+
+    <section class="support section" id="support">
+      <div>
+        <span class="kicker">NEED HELP?</span>
+        <h2>Talk to support.</h2>
+        <p>Have a question about a listing, category or order? Add your Discord support link here.</p>
+      </div>
+      <a class="btn primary" href="#" id="discordBtn">Join Discord →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark">N</span><span>NFA<span class="accent">VAULT</span></span></div>
+    <span>© 2026 NFAVAULT. Demo storefront.</span>
+  </footer>
+
+  <div class="modal" id="productModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
